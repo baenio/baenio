@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" fill="none" role="presentation">
+  <defs>
+    <linearGradient id="w1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9A9A9A" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#9A9A9A" stop-opacity="0.85"/>
+      <stop offset="0.55" stop-color="#6B6B6B" stop-opacity="0.85"/>
+      <stop offset="0.85" stop-color="#9A9A9A" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#9A9A9A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#808080" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#808080" stop-opacity="0.5"/>
+      <stop offset="0.7" stop-color="#6B6B6B" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#808080" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fill1" x1="0" y1="40" x2="0" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#808080" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#808080" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#808080" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#808080" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="600" cy="110" rx="420" ry="60" fill="url(#halo)" opacity="0.5"/>
+
+  <path d="M0 118C150 118 210 62 380 62C540 62 600 118 780 118C960 118 1040 74 1200 74V170H0Z" fill="url(#fill1)"/>
+
+  <path d="M0 118C150 118 210 62 380 62C540 62 600 118 780 118C960 118 1040 74 1200 74" stroke="url(#w1)" stroke-width="2.2" stroke-linecap="round">
+    <animate attributeName="stroke-dasharray" values="0 1500;1500 0" dur="8s" repeatCount="indefinite"/>
+  </path>
+
+  <path d="M0 134C170 134 240 88 430 88C620 88 700 134 880 134C1050 134 1120 104 1200 104" stroke="url(#w2)" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 8">
+    <animate attributeName="stroke-dashoffset" values="0;-144" dur="6s" repeatCount="indefinite"/>
+  </path>
+
+  <g>
+    <circle cx="380" cy="62" r="4.5" fill="#9A9A9A"/>
+    <circle cx="380" cy="62" r="4.5" fill="none" stroke="#9A9A9A" stroke-width="1.2">
+      <animate attributeName="r" values="5;16" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.8;0" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g>
+    <circle cx="780" cy="118" r="4" fill="#6B6B6B"/>
+    <circle cx="780" cy="118" r="4" fill="none" stroke="#6B6B6B" stroke-width="1.2">
+      <animate attributeName="r" values="4.5;14" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.8;0" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <circle cx="430" cy="88" r="3" fill="#9A9A9A">
+    <animate attributeName="opacity" values="0.25;1;0.25" dur="4.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="880" cy="134" r="3" fill="#808080">
+    <animate attributeName="opacity" values="1;0.2;1" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+</svg>

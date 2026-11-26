@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" fill="none" role="presentation">
+  <defs>
+    <linearGradient id="dg" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#808080" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#808080" stop-opacity="0.5"/>
+      <stop offset="0.5" stop-color="#808080" stop-opacity="0.85"/>
+      <stop offset="0.65" stop-color="#808080" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#808080" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 14H1200" stroke="url(#dg)" stroke-width="1.5" stroke-dasharray="5 11">
+    <animate attributeName="stroke-dashoffset" values="0;-160" dur="5s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="600" cy="14" r="4" fill="#808080"/>
+  <circle cx="600" cy="14" r="7" fill="none" stroke="#808080" stroke-width="1.2" stroke-opacity="0.6">
+    <animate attributeName="r" values="5;15" dur="2.8s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values="0.7;0" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+</svg>
