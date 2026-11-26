@@ -39,7 +39,7 @@ I'm a full stack engineer, strongest in the backend and the database: PostgreSQL
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/mail-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/mail-light.svg">
-      <img src="./assets/mail-dark.svg" height="36" alt="Email me@baen.io">
+      <img src="./assets/mail-dark.svg" height="42" alt="Email me@baen.io">
     </picture>
   </a>
 </p>

@@ -1,85 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="412" viewBox="0 0 1200 412" fill="none" role="img" aria-label="Toolbox">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="442" viewBox="0 0 1200 442" fill="none" role="img" aria-label="Toolbox">
   <defs>
-    <linearGradient id="chiplight" x1="0" y1="0" x2="0" y2="35" gradientUnits="userSpaceOnUse">
+    <linearGradient id="chiplight" x1="0" y1="0" x2="0" y2="40" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="rgba(0,0,0,0.035)"/>
       <stop offset="1" stop-color="rgba(0,0,0,0.015)"/>
     </linearGradient>
   </defs>
-  <text x="600" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="2.6" fill="#8A8A8A">LANGUAGES</text>
-  <path d="M450 16H546" stroke="#8A8A8A" stroke-opacity="0.25"/>
-  <path d="M654 16H750" stroke="#8A8A8A" stroke-opacity="0.25"/>
-  <circle cx="540" cy="16" r="2" fill="#666666" fill-opacity="0.7"/>
-  <circle cx="660" cy="16" r="2" fill="#666666" fill-opacity="0.7"/>
-  <rect x="335.0" y="31" width="106" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="388.0" y="53.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">TypeScript</text>
-  <rect x="451.0" y="31" width="102" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="502.0" y="53.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">JavaScript</text>
-  <rect x="563.0" y="31" width="83" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="604.5" y="53.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">Python</text>
-  <rect x="656.0" y="31" width="61" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="686.5" y="53.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">SQL</text>
-  <rect x="727.0" y="31" width="63" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="758.5" y="53.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">Java</text>
-  <rect x="800.0" y="31" width="65" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="832.5" y="53.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">C++</text>
-  <text x="600" y="104" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="2.6" fill="#8A8A8A">BACKEND &amp; DATA</text>
-  <path d="M450 100H526.5" stroke="#8A8A8A" stroke-opacity="0.25"/>
-  <path d="M673.5 100H750" stroke="#8A8A8A" stroke-opacity="0.25"/>
-  <circle cx="520.5" cy="100" r="2" fill="#666666" fill-opacity="0.7"/>
-  <circle cx="679.5" cy="100" r="2" fill="#666666" fill-opacity="0.7"/>
-  <rect x="314.5" y="115" width="86" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="357.5" y="137.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">Node.js</text>
-  <rect x="410.5" y="115" width="80" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="450.5" y="137.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">NestJS</text>
-  <rect x="500.5" y="115" width="113" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="557.0" y="137.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">PostgreSQL</text>
-  <rect x="623.5" y="115" width="80" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="663.5" y="137.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">Prisma</text>
-  <rect x="713.5" y="115" width="95" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="761.0" y="137.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">GraphQL</text>
-  <rect x="818.5" y="115" width="67" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="852.0" y="137.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">tRPC</text>
-  <text x="600" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="2.6" fill="#8A8A8A">FRONTEND</text>
-  <path d="M450 184H550" stroke="#8A8A8A" stroke-opacity="0.25"/>
-  <path d="M650 184H750" stroke="#8A8A8A" stroke-opacity="0.25"/>
-  <circle cx="544" cy="184" r="2" fill="#666666" fill-opacity="0.7"/>
-  <circle cx="656" cy="184" r="2" fill="#666666" fill-opacity="0.7"/>
-  <rect x="358.5" y="199" width="72" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="394.5" y="221.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">React</text>
-  <rect x="440.5" y="199" width="81" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="481.0" y="221.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">Next.js</text>
-  <rect x="531.5" y="199" width="120" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="591.5" y="221.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">Tailwind CSS</text>
-  <rect x="661.5" y="199" width="94" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="708.5" y="221.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">TanStack</text>
-  <rect x="765.5" y="199" width="76" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="803.5" y="221.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">Figma</text>
-  <text x="600" y="272" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="2.6" fill="#8A8A8A">PLATFORM &amp; QUALITY</text>
-  <path d="M450 268H510" stroke="#8A8A8A" stroke-opacity="0.25"/>
-  <path d="M690 268H750" stroke="#8A8A8A" stroke-opacity="0.25"/>
-  <circle cx="504" cy="268" r="2" fill="#666666" fill-opacity="0.7"/>
-  <circle cx="696" cy="268" r="2" fill="#666666" fill-opacity="0.7"/>
-  <rect x="310.5" y="283" width="82" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="351.5" y="305.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">Docker</text>
-  <rect x="402.5" y="283" width="67" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="436.0" y="305.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">AWS</text>
-  <rect x="479.5" y="283" width="75" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="517.0" y="305.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">Vercel</text>
-  <rect x="564.5" y="283" width="138" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="633.5" y="305.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">GitHub Actions</text>
-  <rect x="712.5" y="283" width="107" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="766.0" y="305.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">Playwright</text>
-  <rect x="829.5" y="283" width="60" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="859.5" y="305.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">Jest</text>
-  <text x="600" y="356" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="2.6" fill="#8A8A8A">AI</text>
-  <path d="M450 352H580" stroke="#8A8A8A" stroke-opacity="0.25"/>
-  <path d="M620 352H750" stroke="#8A8A8A" stroke-opacity="0.25"/>
-  <circle cx="574" cy="352" r="2" fill="#666666" fill-opacity="0.7"/>
-  <circle cx="626" cy="352" r="2" fill="#666666" fill-opacity="0.7"/>
-  <rect x="422.5" y="367" width="97" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="471.0" y="389.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">LLM APIs</text>
-  <rect x="529.5" y="367" width="126" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="592.5" y="389.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">Vercel AI SDK</text>
-  <rect x="665.5" y="367" width="112" height="35" rx="17.5" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
-  <text x="721.5" y="389.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">Tool calling</text>
+  <text x="600" y="21" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="3" fill="#8A8A8A">LANGUAGES</text>
+  <path d="M430 17H541" stroke="#8A8A8A" stroke-opacity="0.25"/>
+  <path d="M659 17H770" stroke="#8A8A8A" stroke-opacity="0.25"/>
+  <circle cx="534" cy="17" r="2.2" fill="#666666" fill-opacity="0.7"/>
+  <circle cx="666" cy="17" r="2.2" fill="#666666" fill-opacity="0.7"/>
+  <rect x="293.0" y="32" width="124" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="355.0" y="58.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">TypeScript</text>
+  <rect x="428.0" y="32" width="120" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="488.0" y="58.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">JavaScript</text>
+  <rect x="559.0" y="32" width="96" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="607.0" y="58.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">Python</text>
+  <rect x="666.0" y="32" width="71" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="701.5" y="58.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">SQL</text>
+  <rect x="748.0" y="32" width="73" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="784.5" y="58.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">Java</text>
+  <rect x="832.0" y="32" width="75" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="869.5" y="58.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">C++</text>
+  <text x="600" y="111" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="3" fill="#8A8A8A">BACKEND &amp; DATA</text>
+  <path d="M430 107H519.5" stroke="#8A8A8A" stroke-opacity="0.25"/>
+  <path d="M680.5 107H770" stroke="#8A8A8A" stroke-opacity="0.25"/>
+  <circle cx="512.5" cy="107" r="2.2" fill="#666666" fill-opacity="0.7"/>
+  <circle cx="687.5" cy="107" r="2.2" fill="#666666" fill-opacity="0.7"/>
+  <rect x="269.0" y="122" width="100" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="319.0" y="148.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">Node.js</text>
+  <rect x="380.0" y="122" width="93" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="426.5" y="148.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">NestJS</text>
+  <rect x="484.0" y="122" width="132" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="550.0" y="148.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">PostgreSQL</text>
+  <rect x="627.0" y="122" width="93" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="673.5" y="148.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">Prisma</text>
+  <rect x="731.0" y="122" width="111" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="786.5" y="148.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">GraphQL</text>
+  <rect x="853.0" y="122" width="78" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="892.0" y="148.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">tRPC</text>
+  <text x="600" y="201" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="3" fill="#8A8A8A">FRONTEND</text>
+  <path d="M430 197H546" stroke="#8A8A8A" stroke-opacity="0.25"/>
+  <path d="M654 197H770" stroke="#8A8A8A" stroke-opacity="0.25"/>
+  <circle cx="539" cy="197" r="2.2" fill="#666666" fill-opacity="0.7"/>
+  <circle cx="661" cy="197" r="2.2" fill="#666666" fill-opacity="0.7"/>
+  <rect x="320.0" y="212" width="83" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="361.5" y="238.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">React</text>
+  <rect x="414.0" y="212" width="94" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="461.0" y="238.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">Next.js</text>
+  <rect x="519.0" y="212" width="141" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="589.5" y="238.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">Tailwind CSS</text>
+  <rect x="671.0" y="212" width="110" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="726.0" y="238.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">TanStack</text>
+  <rect x="792.0" y="212" width="88" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="836.0" y="238.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">Figma</text>
+  <text x="600" y="291" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="3" fill="#8A8A8A">PLATFORM &amp; QUALITY</text>
+  <path d="M430 287H501" stroke="#8A8A8A" stroke-opacity="0.25"/>
+  <path d="M699 287H770" stroke="#8A8A8A" stroke-opacity="0.25"/>
+  <circle cx="494" cy="287" r="2.2" fill="#666666" fill-opacity="0.7"/>
+  <circle cx="706" cy="287" r="2.2" fill="#666666" fill-opacity="0.7"/>
+  <rect x="263.5" y="302" width="96" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="311.5" y="328.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">Docker</text>
+  <rect x="370.5" y="302" width="77" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="409.0" y="328.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">AWS</text>
+  <rect x="458.5" y="302" width="88" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="502.5" y="328.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">Vercel</text>
+  <rect x="557.5" y="302" width="163" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="639.0" y="328.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">GitHub Actions</text>
+  <rect x="731.5" y="302" width="125" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="794.0" y="328.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">Playwright</text>
+  <rect x="867.5" y="302" width="69" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="902.0" y="328.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">Jest</text>
+  <text x="600" y="381" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="3" fill="#8A8A8A">AI</text>
+  <path d="M430 377H579" stroke="#8A8A8A" stroke-opacity="0.25"/>
+  <path d="M621 377H770" stroke="#8A8A8A" stroke-opacity="0.25"/>
+  <circle cx="572" cy="377" r="2.2" fill="#666666" fill-opacity="0.7"/>
+  <circle cx="628" cy="377" r="2.2" fill="#666666" fill-opacity="0.7"/>
+  <rect x="392.5" y="392" width="113" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="449.0" y="418.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">LLM APIs</text>
+  <rect x="516.5" y="392" width="149" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="591.0" y="418.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">Vercel AI SDK</text>
+  <rect x="676.5" y="392" width="131" height="40" rx="20" fill="url(#chiplight)" stroke="rgba(0,0,0,0.15)"/>
+  <text x="742.0" y="418.2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111">Tool calling</text>
 </svg>
