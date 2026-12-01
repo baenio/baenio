@@ -12,7 +12,7 @@ I'm a full stack engineer, strongest in the backend and the database: PostgreSQL
 
 - **Backend and data**: schema design, indexes and query plans, Prisma and ZenStack access control, OAuth / OIDC, APIs in Node.js and NestJS.
 - **Full stack delivery**: Next.js and React on the front, Docker, GitHub Actions, Vercel, DigitalOcean and AWS underneath, verified with Playwright and Vitest before anyone clicks.
-- **Leadership and product**: code review, mentoring, technical interviews and architecture decisions, plus delivery ownership while the CTO was on leave. I care about what a feature is for, not only that it works.
+- **Leadership and product**: code review, mentoring, technical interviews and architecture decisions, plus delivery ownership. I care about what a feature is for, not only that it works.
 
 <p align="center">
   <sub>Off the clock: a 3D printer that demands attention, home automation that mostly runs itself, and small game prototypes that may never ship.</sub>
